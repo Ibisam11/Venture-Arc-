@@ -1,0 +1,108 @@
+/* CREATE ACCOUNT PAGE */
+
+.register-page {
+    background: #F4F6F9;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+.register-container {
+    background: white;
+    width: 100%;
+    max-width: 480px;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+}
+
+.register-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.register-heading h1 {
+    color: #10233F;
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.register-heading h2 {
+    color: #10233F;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.register-heading p {
+    color: #687386;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.register-container .form-group {
+    margin-bottom: 18px;
+}
+
+.register-container label {
+    display: block;
+    margin-bottom: 8px;
+    color: #10233F;
+    font-weight: 600;
+}
+
+.register-container input,
+.register-container select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #D5DAE2;
+    border-radius: 6px;
+    font-size: 14px;
+    box-sizing: border-box;
+    background: white;
+}
+
+.register-button {
+    width: 100%;
+    padding: 14px;
+    background: #2563EB;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.register-button:hover {
+    background: #1D4ED8;
+}
+
+.register-login {
+    text-align: center;
+    margin-top: 25px;
+    color: #687386;
+    font-size: 14px;
+}
+
+.register-login a,
+.back-home {
+    color: #2563EB;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.back-home {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+@media (max-width: 500px) {
+    .register-container {
+        padding: 25px 20px;
+    }
+}

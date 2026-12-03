@@ -1,0 +1,220 @@
+/* 1. General page settings */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F4F6F9;
+    color: #10233F;
+}
+
+
+/* 2. Navigation bar */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 22px 7%;
+    background-color: #10233F;
+    color: white;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.navigation {
+    display: flex;
+    gap: 30px;
+}
+
+.navigation a,
+.nav-button a {
+    color: white;
+    text-decoration: none;
+}
+
+.nav-button {
+    background-color: #2563EB;
+    padding: 10px 20px;
+    border-radius: 6px;
+}
+
+
+/* 3. Hero section */
+
+.hero {
+    background-color: #10233F;
+    color: white;
+
+    padding: 100px 7%;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.tagline {
+    color: #60A5FA;
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    color: #D3DCE8;
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.primary-button,
+.secondary-button {
+    display: inline-block;
+    padding: 14px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.primary-button {
+    background-color: #2563EB;
+    color: white;
+}
+
+.secondary-button {
+    border: 1px solid white;
+    color: white;
+}
+
+
+/* 4. Statistics section */
+
+.statistics {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+
+    padding: 50px 7%;
+}
+
+.stat-card {
+    background-color: white;
+    padding: 30px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.stat-card h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+
+/* 5. How it works */
+
+.how-it-works {
+    padding: 70px 7%;
+    text-align: center;
+}
+
+.how-it-works > h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.section-description {
+    color: #64748B;
+    margin-bottom: 35px;
+}
+
+.steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    text-align: left;
+}
+
+.step-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.step-card h3 {
+    margin-bottom: 15px;
+    color: #2563EB;
+}
+
+.step-card p {
+    color: #64748B;
+    line-height: 1.7;
+}
+
+
+/* 6. Footer */
+
+.footer {
+    background-color: #10233F;
+    color: white;
+    text-align: center;
+    padding: 45px 7%;
+}
+
+.footer p {
+    margin-top: 12px;
+    color: #D3DCE8;
+}
+
+.copyright {
+    font-size: 13px;
+}
+
+
+/* 7. Mobile responsiveness */
+
+@media (max-width: 700px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .navigation {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 65px 7%;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .statistics,
+    .steps {
+        grid-template-columns: 1fr;
+    }
+
+}
